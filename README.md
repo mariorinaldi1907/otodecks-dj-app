@@ -62,4 +62,4 @@ MainComponent (AudioAppComponent)
 
 ## Background
 
-Built for the Object-Oriented Programming module of my BSc Computer Science (University of London). The playlist wiring, loop toggle, slider defaults and CMake build were tidied up after submission.
+Built for the Object-Oriented Programming module of my BSc Computer Science. The playlist wiring, loop toggle, slider defaults and CMake build were tidied up after submission.
